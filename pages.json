@@ -1,0 +1,226 @@
+[
+ {
+  "path": "/deals/",
+  "file": "deals/index.html",
+  "title": "Cannabis Deals by Weekday | Rochester's Finest"
+ },
+ {
+  "path": "/deals/clear-the-vault/",
+  "file": "deals/clear-the-vault/index.html",
+  "title": "Clear the Vault: 10 to 30% Off | Rochester's Finest"
+ },
+ {
+  "path": "/deals/veteran-first-responder/",
+  "file": "deals/veteran-first-responder/index.html",
+  "title": "Veteran & First Responder Discount | Rochester's Finest"
+ },
+ {
+  "path": "/deals/green-wednesday/",
+  "file": "deals/green-wednesday/index.html",
+  "title": "Green Wednesday in Rochester NY | Rochester's Finest"
+ },
+ {
+  "path": "/the-price-you-see/",
+  "file": "the-price-you-see/index.html",
+  "title": "The Price You See, Tax Included | Rochester's Finest"
+ },
+ {
+  "path": "/gift-cards/",
+  "file": "gift-cards/index.html",
+  "title": "Dispensary Gift Cards, Rochester NY | Rochester's Finest"
+ },
+ {
+  "path": "/pickup/",
+  "file": "pickup/index.html",
+  "title": "Online Ordering and Pickup | Rochester's Finest"
+ },
+ {
+  "path": "/",
+  "file": "index.html",
+  "title": "Rochester's Finest Cannabis Dispensary | 74 Lake Ave, Rochester NY"
+ },
+ {
+  "path": "/education/",
+  "file": "education/index.html",
+  "title": "Cannabis Education in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/beginners-guide/",
+  "file": "beginners-guide/index.html",
+  "title": "Cannabis for Beginners: A Plain Guide | Rochester's Finest"
+ },
+ {
+  "path": "/understanding-cannabinoids/",
+  "file": "understanding-cannabinoids/index.html",
+  "title": "Cannabinoids Explained: THC, CBD, CBG | Rochester's Finest"
+ },
+ {
+  "path": "/terpene-profile/",
+  "file": "terpene-profile/index.html",
+  "title": "Terpenes Explained by Smell | Rochester's Finest"
+ },
+ {
+  "path": "/understanding-different-cannabis-strains-indica-sativa-and-hybrid-explained-2/",
+  "file": "understanding-different-cannabis-strains-indica-sativa-and-hybrid-explained-2/index.html",
+  "title": "Indica vs Sativa vs Hybrid | Rochester's Finest"
+ },
+ {
+  "path": "/the-benefits-of-cbd-oil-a-comprehensive-guide-to-its-uses-and-effects-2/",
+  "file": "the-benefits-of-cbd-oil-a-comprehensive-guide-to-its-uses-and-effects-2/index.html",
+  "title": "CBD Oil Explained: How to Read It | Rochester's Finest"
+ },
+ {
+  "path": "/cbd-for-stress-relief-how-cannabidiol-can-help-you-find-calm-in-a-hectic-world-2/",
+  "file": "cbd-for-stress-relief-how-cannabidiol-can-help-you-find-calm-in-a-hectic-world-2/index.html",
+  "title": "CBD, THC and Ratios Explained | Rochester's Finest"
+ },
+ {
+  "path": "/faq/",
+  "file": "faq/index.html",
+  "title": "FAQ: Orders, Prices, Returns | Rochester's Finest"
+ },
+ {
+  "path": "/privacy-policy/",
+  "file": "privacy-policy/index.html",
+  "title": "Privacy Policy | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/terms-of-service/",
+  "file": "terms-of-service/index.html",
+  "title": "Terms of Service | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/end-user-license-agreement/",
+  "file": "end-user-license-agreement/index.html",
+  "title": "End User License Agreement | Rochester's Finest"
+ },
+ {
+  "path": "/accessibility/",
+  "file": "accessibility/index.html",
+  "title": "Accessibility | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/404",
+  "file": "404.html",
+  "title": "Page Not Found | Rochester's Finest"
+ },
+ {
+  "path": "/halloween/",
+  "file": "halloween/index.html"
+ },
+ {
+  "path": "/dispensary-near-greece-ny/",
+  "file": "dispensary-near-greece-ny/index.html",
+  "title": "Dispensary Near Greece, NY | Rochester's Finest"
+ },
+ {
+  "path": "/dispensary-near-irondequoit-ny/",
+  "file": "dispensary-near-irondequoit-ny/index.html",
+  "title": "Dispensary Near Irondequoit | Rochester's Finest"
+ },
+ {
+  "path": "/dispensary-near-high-falls-rochester/",
+  "file": "dispensary-near-high-falls-rochester/index.html",
+  "title": "Dispensary Near High Falls | Rochester's Finest"
+ },
+ {
+  "path": "/lounge/",
+  "file": "lounge/index.html",
+  "title": "The Lounge | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/first-visit/",
+  "file": "first-visit/index.html",
+  "title": "Your First Dispensary Visit | Rochester's Finest"
+ },
+ {
+  "path": "/events/",
+  "file": "events/index.html",
+  "title": "Events at 74 Lake | Rochester's Finest"
+ },
+ {
+  "path": "/visit/",
+  "file": "visit/index.html",
+  "title": "Hours & Directions | Rochester's Finest, 74 Lake Ave"
+ },
+ {
+  "path": "/contact/",
+  "file": "contact/index.html",
+  "title": "Contact | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/reviews/",
+  "file": "reviews/index.html",
+  "title": "Reviews: 4.8 from 247 | Rochester's Finest"
+ },
+ {
+  "path": "/shop/",
+  "file": "shop/index.html",
+  "title": "Shop the Menu | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/shop/flower/",
+  "file": "shop/flower/index.html",
+  "title": "Cannabis Flower in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/pre-rolls/",
+  "file": "shop/pre-rolls/index.html",
+  "title": "Pre-Rolls in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/vapes/",
+  "file": "shop/vapes/index.html",
+  "title": "Cannabis Vapes in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/concentrates/",
+  "file": "shop/concentrates/index.html",
+  "title": "Cannabis Concentrates in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/edibles/",
+  "file": "shop/edibles/index.html",
+  "title": "Cannabis Edibles in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/tinctures-topicals/",
+  "file": "shop/tinctures-topicals/index.html",
+  "title": "Cannabis Tinctures & Topicals in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/accessories/",
+  "file": "shop/accessories/index.html",
+  "title": "Cannabis Accessories in Rochester, NY | Rochester's Finest"
+ },
+ {
+  "path": "/shop/brands/",
+  "file": "shop/brands/index.html",
+  "title": "Shop by Brand | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/shop/specials/",
+  "file": "shop/specials/index.html",
+  "title": "Specials on the Menu | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/our-story/",
+  "file": "our-story/index.html",
+  "title": "Our Story: Flour City to Flower City | Rochester's Finest"
+ },
+ {
+  "path": "/about-us/",
+  "file": "about-us/index.html",
+  "title": "About Us | Rochester's Finest Cannabis Dispensary"
+ },
+ {
+  "path": "/community/",
+  "file": "community/index.html",
+  "title": "Rochester's Own: Our Community | Rochester's Finest"
+ },
+ {
+  "path": "/sitemap/",
+  "file": "sitemap/index.html",
+  "title": "Site map | Rochester's Finest Cannabis Dispensary"
+ }
+]
