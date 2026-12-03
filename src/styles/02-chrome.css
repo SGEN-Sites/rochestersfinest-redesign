@@ -79,6 +79,7 @@
 @media(max-width:1180px){.hdr__nav,.hdr__stat{display:none}.burger{display:grid}.hdr__r{margin-left:auto}}
 @media(max-width:1180px) and (min-width:701px){.hdr__stat{display:block}}
 @media(max-width:1100px){.ftr__cols{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:1000px){.ftr__news{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){
   .hdr__logo{margin-top:5px}.hdr__logo .logo,.hdr.is-solid .hdr__logo .logo{width:142px}.hdr__cta{display:none}
   .sbar{left:0;right:0;bottom:0;width:100%;transform:none}.sbar>ul{border-radius:0;border-width:2px 0 0;padding-bottom:env(safe-area-inset-bottom)}.sbar.is-off,.gate-open .sbar,.cart-open .sbar,.sheet-up .sbar{transform:translateY(120%)}
