@@ -20,6 +20,9 @@
     new MutationObserver(q).observe(B, { attributes: true, attributeFilter: ['style', 'class'] }); new MutationObserver(q).observe(d.documentElement, { attributes: true, attributeFilter: ['style', 'class'] });
     var fr = frame(); if (fr) { new MutationObserver(q).observe(fr, { attributes: true }); if (fr.parentNode) new MutationObserver(q).observe(fr.parentNode, { attributes: true }); }
   }
+  /* at checkout the page title and the category row fold away, so the form and the order button are in view */
+  function atCheckout() { var on = /^(checkout|order)/.test(new URLSearchParams(location.search).get('dtche[path]') || ''); if (on === B.classList.contains('at-checkout')) return; B.classList.toggle('at-checkout', on); W.scrollTo({ top: 0, behavior: 'instant' }); }
+  W.addEventListener('message', function (e) { if (e.origin === 'https://dutchie.com') [60, 500].forEach(function (ms) { setTimeout(atCheckout, ms); }); }); W.addEventListener('popstate', atCheckout); atCheckout();
   /* the menu's "Added to cart" panel can reach the bottom of the screen, so our bar drops away until you scroll on */
   var y0 = 0, ty = 0; function back() { if (Math.abs(W.scrollY - y0) < 40) return; B.classList.remove('sheet-up'); W.removeEventListener('scroll', back); }
   W.addEventListener('message', function (e) { if (e.origin !== 'https://dutchie.com' || typeof e.data !== 'string' || e.data.indexOf('"add_to_cart"') < 0) return; B.classList.add('sheet-up'); W.removeEventListener('scroll', back); clearTimeout(ty); ty = setTimeout(function () { y0 = W.scrollY; W.addEventListener('scroll', back, { passive: true }); }, 1500); });
