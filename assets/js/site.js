@@ -105,7 +105,7 @@
 
   /* ---------- reveals, with a fail-safe so nothing can stay hidden ---------- */
   var rv = $$('[data-rise],[data-in],[data-dev],[data-seen],.pcard--pick,.week');
-  if ('IntersectionObserver' in W && !RM) { var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: .12, rootMargin: '0px 0px -5% 0px' }); rv.forEach(function (el) { io.observe(el); }); setTimeout(function () { rv.forEach(function (el) { if (el.getBoundingClientRect().top < W.innerHeight) el.classList.add('is-in'); }); }, 2200); } else root.classList.add('reveal-all');
+  if ('IntersectionObserver' in W && !RM) { var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { threshold: .12, rootMargin: '0px 0px -5% 0px' }); rv.forEach(function (el) { io.observe(el); }); setTimeout(function () { rv.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.height && r.top < W.innerHeight) el.classList.add('is-in'); }); }, 2200); } else root.classList.add('reveal-all');
 
   /* ---------- preview forms never send ---------- */
   $$('form[data-preview-form]').forEach(function (f) { f.addEventListener('submit', function (e) { e.preventDefault(); if (!f.checkValidity()) { f.reportValidity(); return; } var ok = $('[role=status]', f); if (ok) ok.hidden = false; f.classList.add('is-sent'); }); });

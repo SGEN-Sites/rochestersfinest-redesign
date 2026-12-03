@@ -285,7 +285,7 @@ address{font-style:normal}table{border-collapse:collapse;width:100%}
 .intro .hero__bg{animation:develop 1.300s ease-out both}.intro .hero__leak{background:linear-gradient(100deg,transparent 20%,rgba(255,196,98,.65) 46%,rgba(255,118,40,.42) 56%,transparent 76%);mix-blend-mode:screen;animation:leakin 1.200s ease-out both}
 @keyframes develop{0%{filter:brightness(1.900) contrast(.4) sepia(.75)}35%{filter:brightness(1.500) contrast(.62) sepia(.5)}100%{filter:none}}@keyframes leakin{0%{opacity:1;transform:translateX(-70%)}70%{opacity:.85}100%{opacity:0;transform:translateX(80%)}}
 /* on the home page the age check stands in front of the living falls */
-.hold .home main>.hero~*{content-visibility:hidden;contain-intrinsic-size:auto 1000px}
+.hero-first .home main>.hero~*{display:none}
 .home .gate{background:rgba(9,8,7,.34)}.home .gate::before{content:"";position:fixed;left:0;right:0;top:0;height:170px;background:linear-gradient(#0e0e0c 35px,rgba(14,14,12,.7) 62px,transparent);pointer-events:none}.home .gate__bg{display:none}.home.gate-open .hdr,.home.gate-open .tick{opacity:0}.home .hdr,.home .tick{transition:opacity .6s,transform .45s var(--ease)}
 /* ---------------- the case ---------------- */
 .case{padding-top:clamp(20px,2vw,30px)}
