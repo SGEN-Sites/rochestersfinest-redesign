@@ -108,6 +108,7 @@
 @media(max-width:1180px){.ln-hero--couch .phero__bg img{object-position:100% 12%}.ln-hero--three .lead{max-width:33ch}.ln-min.ln-min--couch li:nth-child(odd){border-left:0}}
 /* tablets: narrower words beside the picture; the three buds and the wall sign are shown whole */
 @media(min-width:701px) and (max-width:1000px){
+  .ln-sheet__in .film--3 .film__in{grid-template-columns:repeat(3,minmax(0,1fr))}
   .ln-hero .lead{max-width:32ch}.ln-hero--couch .phero__bg img{object-position:50% 0}
   .ln-hero--three{min-height:0;padding-top:calc(var(--hh) + 384px)}.ln-hero--three .phero__bg{inset:104px 0 auto 0;width:100%;height:444px;-webkit-mask-image:linear-gradient(0deg,transparent,#000 22%);mask-image:linear-gradient(0deg,transparent,#000 22%)}.ln-hero--three .phero__bg img{object-position:50% 50%}.ln-hero--three.phero--img::before{background:linear-gradient(180deg,var(--ink) 106px,rgba(17,17,17,0) 190px)}.ln-hero--three .lead{max-width:none}
   .ln-hero--faq .phero__bg{inset:74px 0 auto auto;width:60vw;height:auto;aspect-ratio:1600/1315;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%),linear-gradient(0deg,transparent,#000 26%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 24%),linear-gradient(0deg,transparent,#000 26%);mask-composite:intersect}.ln-hero--faq .phero__bg img{object-position:50% 50%}.ln-hero--faq.phero--img::before{background:linear-gradient(180deg,var(--ink) 74px,rgba(17,17,17,0) 150px)}.ln-hero--faq .lead{max-width:24ch}
