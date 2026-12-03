@@ -265,7 +265,8 @@ address{font-style:normal}table{border-collapse:collapse;width:100%}
 .hero__gl,.hero__mist{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1s ease}.hero__gl.is-on,.hero__mist.is-on{opacity:1}
 .hero__mist{z-index:3;pointer-events:none}
 .hero__shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,12,10,.36),rgba(14,12,10,0) 22%,rgba(14,12,10,0) 44%,rgba(17,16,15,.6) 71%,rgba(17,17,17,.93) 88%,#111 100%)}
-.hero__in{position:relative;z-index:2}
+/* the headline stands in the mist; the words and buttons under it stand in front of it */
+.hero__in{position:relative}.hero__h{position:relative;z-index:2}.hero__row,.hero__stat{position:relative;z-index:4}
 .hero__h{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .2em;font:400 clamp(50px,9.9vw,146px)/.98 var(--fd);text-transform:uppercase;letter-spacing:.006em;text-shadow:0 3px 34px rgba(10,8,6,.45)}
 .hero__fin{font-size:1.4em;line-height:.6;margin-left:.02em;text-shadow:0 3px 30px rgba(10,8,6,.5)}
 .hero__stat{display:none}
@@ -275,13 +276,13 @@ address{font-style:normal}table{border-collapse:collapse;width:100%}
 .hero__dl{display:grid;gap:2px}.hero__dl small{font-weight:700;font-size:15px;color:var(--soft)}.hero__dl small::after{content:"'s deal"}.hero__dl b{font:400 clamp(24px,2vw,29px)/1.06 var(--fd);text-transform:uppercase;color:var(--gold)}.hero__dl>span{font-size:16px;line-height:1.35}
 .hero__deal>.ico{width:26px;height:26px;color:var(--gold);transition:transform .3s var(--ease)}.hero__deal:hover{transform:translateY(-5px);border-color:var(--gold)}.hero__deal:hover>.ico{transform:translateX(6px)}
 /* the entrance: letters rise out of the river, the script writes itself */
-.js .hero__w{opacity:0;transform:translateY(46px)}.js .hero__fin{clip-path:inset(-30% 102% -40% -6%)}.js .hero__row>*{opacity:0;transform:translateY(24px)}
+.js .hero__w{opacity:0;transform:translateY(46px)}.js .hero__fin{clip-path:inset(-100% 102% -100% -14%)}.js .hero__row>*{opacity:0;transform:translateY(24px)}
 .entered .hero__w{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .95s var(--ease)}.entered .hero__w:nth-child(2){transition-delay:.1s}
-.entered .hero__fin{clip-path:inset(-30% -12% -40% -6%);transition:clip-path 1.150s .38s cubic-bezier(.45,.1,.3,1)}
+.entered .hero__fin{clip-path:inset(-100% -14% -100% -14%);transition:clip-path 1.150s .38s cubic-bezier(.45,.1,.3,1)}
 .entered .hero__row>*{opacity:1;transform:none;transition:opacity .8s .55s,transform .9s .55s var(--ease)}.entered .hero__deal{transition:opacity .8s .7s,transform .9s .7s var(--ease),border-color .3s}
 .entered.settled .hero__deal{transition:transform .35s var(--ease),border-color .3s}
 /* first visit only: the print is exposed and develops, with light slipping in from the side */
-.hero__leak{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0}
+.hero__leak{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0}
 .intro .hero__bg{animation:develop 1.300s ease-out both}.intro .hero__leak{background:linear-gradient(100deg,transparent 20%,rgba(255,196,98,.65) 46%,rgba(255,118,40,.42) 56%,transparent 76%);mix-blend-mode:screen;animation:leakin 1.200s ease-out both}
 @keyframes develop{0%{filter:brightness(1.900) contrast(.4) sepia(.75)}35%{filter:brightness(1.500) contrast(.62) sepia(.5)}100%{filter:none}}@keyframes leakin{0%{opacity:1;transform:translateX(-70%)}70%{opacity:.85}100%{opacity:0;transform:translateX(80%)}}
 /* on the home page the age check stands in front of the living falls */
@@ -375,15 +376,15 @@ address{font-style:normal}table{border-collapse:collapse;width:100%}
 .visit__pin{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 20px 10px 16px;border-radius:14px;background:var(--leaf);color:var(--leaf-ink);text-decoration:none;font-size:15px;line-height:1.3;box-shadow:var(--lift);transition:transform .3s var(--ease)}.visit__pin b{display:block;font:400 23px/1.1 var(--fd);text-transform:uppercase}.visit__pin:hover{transform:translateY(-4px)}.visit__pin .ico{width:28px;height:28px}.visit__cred{position:absolute;right:12px;top:10px;font-size:12.500px;color:#a9a597}
 .visit__t{display:grid;gap:18px;align-content:center;justify-items:start}.ticks{display:grid;gap:10px}.ticks li{display:flex;gap:13px;align-items:flex-start;line-height:1.45}.ticks .ico{color:var(--leaf);margin-top:1px}.ticks a{font-weight:700;white-space:nowrap}
 .learn__c{display:grid;gap:14px}.learn__c .gcard{display:grid;grid-template-columns:42% 1fr;align-items:center}.learn__c .gcard__p{height:100%;min-height:176px;aspect-ratio:auto}.print--s blockquote{font-size:clamp(22px,1.900vw,27px);line-height:1.25;font-weight:650}.learn .head{margin-bottom:24px}.learn .more{margin-top:14px}
-@media(max-width:1180px){.week__o{font-size:13px}.price__m{grid-template-columns:1fr}.morph__t{flex-direction:column;align-items:flex-start}}
+@media(max-width:1180px){.hero__row{grid-template-columns:1fr 1fr;margin-top:28px}.hero__row .lead{grid-column:1/-1;max-width:none}.week__o{font-size:13px}.price__m{grid-template-columns:1fr}.morph__t{flex-direction:column;align-items:flex-start}}
 @media(max-width:1000px){
-  .hero__h{font-size:clamp(58px,14.800vw,132px)}.hero__row{grid-template-columns:1fr 1fr}.hero__row .lead{grid-column:1/-1;max-width:none}.hero__stat{display:inline-flex;margin-bottom:14px}
+  .hero__h{font-size:clamp(58px,14.800vw,132px)}.hero__row{margin-top:34px}
   .price__g,.door__g,.visit__g{grid-template-columns:minmax(0,1fr)}.price__l{grid-row:2}.dcards{grid-template-columns:1fr 1fr}.dcards>:first-child{grid-column:1/-1}.vault{grid-template-columns:repeat(3,1fr)}.vault a{grid-template-columns:1fr;gap:4px}.vault .ico{display:none}
   .film--3 .film__in{grid-template-columns:repeat(2,minmax(0,1fr))}.prints{grid-template-columns:1fr 1fr}.print:first-child{grid-column:1/-1;grid-row:auto}.visit__map{min-height:460px}
   .week__tabs{grid-template-columns:repeat(7,1fr)}.week__o{display:none}.week__tabs button{min-height:68px}.case .head{padding-right:34%}
 }
 @media(max-width:700px){
-  .hero{min-height:max(640px,min(820px,calc(100svh - 36px)));padding-bottom:88px;background:#111}.hero__bg,.hero__mist{bottom:auto;height:min(100%,132vw)}.hero__stage{left:calc((100cqw - var(--sw))*.5263)}.hero .lead__x{display:none}.hero__h{font-size:clamp(46px,15.200vw,100px);display:block;line-height:1}.hero__fin{display:block;font-size:1.720em;line-height:.74;margin:.02em 0 0 -.02em}.hero__row{grid-template-columns:1fr;gap:14px;margin-top:14px}
+  .hero{min-height:max(640px,min(820px,calc(100svh - 36px)));padding-bottom:88px;background:#111}.hero__bg,.hero__mist{bottom:auto;height:min(100%,132vw)}.hero__stage{left:calc((100cqw - var(--sw))*.5263)}.hero .lead__x{display:none}.hero__stat{display:inline-flex;margin-bottom:14px}.hero__h{font-size:clamp(46px,15.200vw,100px);display:block;line-height:1}.hero__fin{display:block;font-size:1.720em;line-height:.74;margin:.02em 0 0 -.02em}.hero__row{grid-template-columns:1fr;gap:14px;margin-top:14px}
   .hero__deal{padding:11px 16px 12px}.hero__dl{grid-template-columns:1fr;gap:0}.hero__dl>span{font-size:15px}.hero__dl b{font-size:25px}.hero__shade{background:linear-gradient(180deg,rgba(14,12,10,.4),rgba(14,12,10,0) 24%,rgba(14,12,10,0) 52%,rgba(17,16,15,.62) 76%,#111 99%)}
   .case .head{padding-right:0}.case .head__t{padding-right:0}.case .d2{padding-right:38%}.lay--jar{width:104px;right:4%;top:-34px}.lay--roll{width:62px;right:33%;top:-40px}.lay--bud{display:none}
   .price__proof{grid-template-columns:190px 1fr;gap:12px}.price__r .acts{width:100%}.stag__p{font-size:128px}.stag{width:min(330px,100%)}

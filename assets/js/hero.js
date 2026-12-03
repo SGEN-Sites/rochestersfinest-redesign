@@ -60,10 +60,10 @@
       'float fp=sin(t*(6.4+f*.5)+f*2.)*smoothstep(-.15,.45,sin(t*.5+f*2.3));vec2 gp=(zt-vec2(gx,gy))*AS;ga=max(ga,gull(gp,gs,fp,.18*cos(t*.21+f*1.9)*(1.-2.*rt)));}' +
       'ga*=(1.-smoothstep(.3,.7,dw.b));c=mix(c,mix(vec3(1.,.93,.82)*(.75+.25*c.r),vec3(.20,.19,.22),smoothstep(.3,.8,m.b)),ga*.92);\n') +
     'c+=(h(gl_FragCoord.xy*.37+fract(t)*61.)-.5)*.018;gl_FragColor=vec4(c,1.);}';
-  // the layer in front of the headline: wisps lift off the base of the falls and drift left across the letters
+  // the layer in front of the headline: wisps lift off the base of the falls and drift left across the letters, and thin out before the layer ends
   var MS = '#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecision mediump float;\n#endif\n#define OCT 4\nvarying vec2 v;uniform float t,amp;uniform vec4 vw;uniform vec2 cam;\n' + NOISE +
     'void main(){vec2 uv=vw.xy+v*vw.zw+cam*.03;vec2 q=(uv-vec2(.40,.735))*vec2(1.25,2.5);float env=exp(-dot(q,q)*2.6);vec2 p=vec2(uv.x*3.1+t*.042,uv.y*4.6+t*.06);' +
-    'float w=fb(p+vec2(fb(p*1.6-vec2(t*.03,0.)),fb(p*1.3+9.+vec2(0.,t*.025)))*1.15);float a=smoothstep(.5,.98,w)*env*.62*amp;gl_FragColor=vec4(vec3(1.,.95,.88)*a,a);}';
+    'float w=fb(p+vec2(fb(p*1.6-vec2(t*.03,0.)),fb(p*1.3+9.+vec2(0.,t*.025)))*1.15);float a=smoothstep(.5,.98,w)*env*.62*amp*(1.-smoothstep(.72,.985,v.y));gl_FragColor=vec4(vec3(1.,.95,.88)*a,a);}';
 
   function ctx(c, o) { return c.getContext('webgl2', o) || c.getContext('webgl', o); }
   function prog(g, fs) {
