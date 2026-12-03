@@ -1,0 +1,10 @@
+node_modules/
+/dist/
+/dist-preview/
+/publish/
+/private/
+/audit/
+/assets/
+.mcp.json
+.env*
+.DS_Store

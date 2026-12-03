@@ -1,0 +1,173 @@
+{
+ "schema": "site-reforge/client-facts@1",
+ "note": "Every claim on the rebuild comes from one of these sources. Anything marked confirm should be checked with the shop before go-live.",
+ "legalName": "Rochester's Finest Cannabis Dispensary",
+ "brand": "Rochester's Finest",
+ "phone": [
+  "(585) 286-9995"
+ ],
+ "email": [],
+ "addresses": [
+  "74 Lake Ave, Rochester, NY 14608"
+ ],
+ "hours": "Sunday 10 AM to 6 PM; Monday 9 AM to 9 PM; Tuesday 9 AM to 9 PM; Wednesday 9 AM to 9 PM; Thursday 9 AM to 9 PM; Friday 9 AM to 9 PM; Saturday 9 AM to 9 PM",
+ "licences": [
+  "OCM-RETL-24-000080"
+ ],
+ "certifications": [
+  "Women-owned",
+  "LGBTQ+ friendly",
+  "Trans safe space",
+  "Veterans & first responders"
+ ],
+ "awards": [],
+ "statistics": [
+  "4.8 stars from 247 Google reviews",
+  "899 menu items on December 3, 2026"
+ ],
+ "testimonials": [
+  {
+   "by": "Liv S",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Chris Toscano",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Jose Reyes",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Sabrina",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Tyler Delbridge",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Sherri Lynn",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Albert Algarin",
+   "source": "Google review shown on the current website"
+  },
+  {
+   "by": "Kutta Mack",
+   "source": "Google review shown on the current website"
+  }
+ ],
+ "clients": [],
+ "guarantees": [],
+ "pricing": [
+  "Menu prices are before tax. Cannabis: 13% in total. Accessories: 8%. The register rounds up to the next 5 cents (seen at checkout 2026-12-03).",
+  "Magic Garden · EJAY Jelly Pancake 1g hash resin vape: $56.00 before tax",
+  "Wyld Elderberry 2:1 100 mg THC, 10 pieces: $18.90 before tax",
+  "Magic Garden · EJAY Super Sour D 1g hash resin vape: $56.00 before tax",
+  "Grassroots Orange Z 3.5g flower: $35.40 before tax",
+  "Dark Heart Blackened Blue 3.5g flower: $45.00 before tax",
+  "Dark Heart Delphi Diesel 3.5g flower: $45.00 before tax",
+  "Rolling Green East Coast Sour Diesel 3.5g flower: $53.00 before tax",
+  "The Plug Pack Cherry Pie 28g flower: $100.00 before tax",
+  "Florist Farms Apple Fritter 1g infused pre-roll: $16.00 before tax",
+  "PUFF Pre-Rolls Alien OG 1g pre-roll: $12.00 before tax",
+  "Fernway Alpine Strawberry 2g Pro vape: $83.00 before tax",
+  "Select BRIQ 2 Papayahuasca 2g all-in-one vape: $54.00 before tax",
+  "STIIIZY Blue Dream 1g pod: $40.00 before tax",
+  "Grön Dark Chocolate Mini Bar 1:1 CBN and THC: $12.60 before tax",
+  "Grön Milk Chocolate 3:1 CBG and THC bar: $22.00 before tax",
+  "MFNY Cabo Rush x Superboof 10 live resin gummies: $22.12 before tax",
+  "Heavy Hitters Grape Ape 2g live rosin jar: $150.00 before tax",
+  "New York Honey Jungle Juice 1g cured sugar: $40.00 before tax",
+  "ayrloom Everyday Drops 1:3 Tincture, THC and CBD: $30.09 before tax",
+  "Bison Botanics Salve 3:1 Topical, CBD and THC: $50.00 before tax",
+  "Human Grade Aluminum Grinder Four piece, black: $13.89 before tax",
+  "Elements Ultra Thin Papers King size slim: $2.31 before tax",
+  "BIC Rochester's Finest Lighter Green: $2.78 before tax"
+ ],
+ "services": [
+  "In-store shopping",
+  "Online ordering for pickup (usually ready in 10 to 20 minutes)",
+  "Curbside on request by phone (confirm)",
+  "Veteran and first-responder discounts (amount: confirm)",
+  "Gift cards $25, $50, $100"
+ ],
+ "deals": {
+  "weekdays": [
+   "Monday: MyHi Mondays, 20% off all MyHi products",
+   "Tuesday: Florist Farms Tuesday, Buy one, get one 20% off all Florist Farms pre-rolls and vapes",
+   "Wednesday: Clear the Vault, Up to 30% off dated stock in the vault",
+   "Thursday: Heavy Hitters Thursday, 25% off all Heavy Hitters",
+   "Friday: Fernway Fridays, Buy one, get one 20% off Fernway vapes",
+   "Saturday: Puff, two by two, Buy one, get one for 5¢ Puff 1g infused pre-rolls",
+   "Sunday: Wyld Sunday, Buy one, get one for a penny all Wyld gummies"
+  ],
+  "standing": [
+   "20% off Rythm and Good Green",
+   "25% off House of Trees",
+   "$5 off select Major 3.5g flower",
+   "$7 off all Cultured 3.5g flower",
+   "$6.50 off Voice of the Plant 3.5g flower",
+   "50% off a Revival all-in-one dab device when you buy any 1g Revival rosin jar",
+   "Bundle a STIIIZY pod with a Pro battery",
+   "Get one for 5¢ Puff 1g infused pre-rolls, when you buy one",
+   "Get one for 5¢ Puff infused 5-packs, when you buy one",
+   "Get one for 1¢ all Wyld gummies, when you buy one",
+   "$10 I Am Goodness Milk Chocolate Buttons"
+  ],
+  "vault": [
+   "10% off with 90 days left",
+   "20% off with 60 days left",
+   "30% off with 30 days left"
+  ],
+  "named": [
+   "Dank Daily Drops 20% off",
+   "Baked Bargain 50% off",
+   "Top-Shelf Takeover 35% off"
+  ],
+  "dime": [
+   "December 10: Buy one Dime vape, get one for $1",
+   "December 20: Buy one Dime vape, get one 50% off",
+   "December 30: Buy one Dime vape, get one 50% off"
+  ]
+ },
+ "serves": [
+  "Rochester",
+  "Greece",
+  "Irondequoit"
+ ],
+ "opened": "Fall 2024 (confirm the date)",
+ "sources": {
+  "identity": [
+   "https://rochestersfinestcannabis.com/ (captured 2026-12-03)",
+   "Google Business Profile, as supplied in the brief"
+  ],
+  "menuAndDeals": [
+   "the shop's own online menu (captured 2026-12-03)",
+   "https://rochestersfinestcannabis.com/ (captured 2026-12-03)"
+  ],
+  "tax": [
+   "the shop's own online menu (captured 2026-12-03)",
+   "shelf tags in the shop photos"
+  ],
+  "legalLines": [
+   "New York OCM and 9 NYCRR 129.3",
+   "https://rochestersfinestcannabis.com/ (captured 2026-12-03)"
+  ],
+  "story": [
+   "the project brief and brand book",
+   "https://rochestersfinestcannabis.com/ (captured 2026-12-03)"
+  ],
+  "categories": [
+   "Flower: 199 items (the shop's own online menu (captured 2026-12-03))",
+   "Pre-Rolls: 247 items (the shop's own online menu (captured 2026-12-03))",
+   "Vapes: 203 items (the shop's own online menu (captured 2026-12-03))",
+   "Concentrates: 47 items (the shop's own online menu (captured 2026-12-03))",
+   "Edibles: 113 items (the shop's own online menu (captured 2026-12-03))",
+   "Tinctures & Topicals: 7 items (the shop's own online menu (captured 2026-12-03))",
+   "Accessories: 83 items (the shop's own online menu (captured 2026-12-03))"
+  ]
+ }
+}

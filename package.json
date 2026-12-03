@@ -1,0 +1,12 @@
+{
+  "name": "rochestersfinest-redesign",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node src/build.mjs --out dist",
+    "preview": "node src/build.mjs --preview --base /rochestersfinest-redesign/ --out dist-preview"
+  }
+}
