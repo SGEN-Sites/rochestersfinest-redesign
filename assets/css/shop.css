@@ -31,3 +31,5 @@
 }
 /* while the cart is open the menu pins the page to its top, so fold away what sits above it: the cart gets the full height */
 .shop.cart-open :is(.tick,.shead,.chips,.swap,.mfacts,.bwall,.quick){display:none}.shop{overflow-anchor:none}
+/* checkout: the form first, under a slim header */
+.shop.at-checkout :is(.shead__bg,.shead__in,.chips,.swap,.mfacts,.bwall,.quick){display:none}.shop.at-checkout .shead{min-height:0;padding:calc(var(--hh) + 10px) 0 12px}.shop.at-checkout .menu{padding-top:16px}
